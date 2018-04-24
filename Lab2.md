@@ -1,29 +1,29 @@
 # Assignment 2
 ## Implementing the Text classification with CNN model with data set - amazon customer reviews
 
-[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/code1.png]]
+[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Lab2/code1.png]]
 
-[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/code2.png]]
+[[hhttps://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Lab2/code2.png]]
 
-[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/code3.png]]
+[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Lab2/code3.png]]
 
-[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/code4.png]]
+[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Lab2/code4.png]]
 
 
 ## Output
-[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Output1.png]]
+[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Lab2/Output1.png]]
 
-[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Output2.png]]
+[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Lab2/Output2.png]]
 
 ## Executing the graph in tensorboard
 
-[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Tensorboard1.png]]
+[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Lab2/Tensorboard1.png]]
 
-[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Tensorboard2.png]]
+[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Lab2/Tensorboard2.png]]
 
 ## The accuracy
-[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/accuracy.PNG]]
+[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Lab2/accuracy.PNG]]
 
 ## The loss
 
-[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/loss.PNG]]
+[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Lab2/loss.PNG]]
