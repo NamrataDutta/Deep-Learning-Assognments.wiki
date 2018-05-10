@@ -14,3 +14,6 @@
 ## CNN result
 
 [[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Lab3/Documentation/CNN.png]]
+
+
+# CNN has more accuracy and more efficient
