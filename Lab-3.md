@@ -5,6 +5,12 @@
 
 ## LSTM result
 
+[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Lab3/Documentation/LSTM.png]]
+
 ## RNN result
 
+[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Lab3/Documentation/RNN.png]]
+
 ## CNN result
+
+[[https://github.com/NamrataDutta/Deep-Learning-Assognments/blob/master/Lab3/Documentation/CNN.png]]
